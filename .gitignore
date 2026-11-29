@@ -1,0 +1,22 @@
+.venv/
+.tools/
+node_modules/
+dist/
+*.tsbuildinfo
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*/*
+!models/*/.gitkeep
+experiments/*/*
+!experiments/*/.gitkeep
+*.sqlite3
+Thumbs.db
+# Local submission reports contain student names and IDs.
+/docs/QuantumShield_AI_Capstone_Report*.docx
+/docs/~$*.docx
